@@ -8,7 +8,6 @@ import io.github.miklires.mcraft.registry.ItemRegistry;
 import io.github.miklires.mcraft.registry.RecipeRegistry;
 import io.github.miklires.mcraft.api.DefaultMCraftAPI;
 import io.github.miklires.mcraft.api.MCraftAPI;
-import org.bstats.bukkit.Metrics;
 
 public class MCraft extends JavaPlugin {
 
@@ -40,7 +39,6 @@ public class MCraft extends JavaPlugin {
         command.setExecutor(commandHandler);
         command.setTabCompleter(commandHandler);
         getServer().getServicesManager().register(MCraftAPI.class, new DefaultMCraftAPI(this), this, org.bukkit.plugin.ServicePriority.Normal);
-        if (getConfig().getBoolean("metrics.enabled", true) && getConfig().getInt("metrics.bstats-id", 0) > 0) new Metrics(this, getConfig().getInt("metrics.bstats-id"));
         if (getConfig().getBoolean("updates.enabled", true)) io.github.miklires.mcraft.update.UpdateChecker.checkAsync(this, getConfig().getString("updates.modrinth-project-id", ""));
 
         getLogger().info("mCraft enabled. Items: " + itemRegistry.all().size()

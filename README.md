@@ -11,7 +11,6 @@
     <a href="https://discord.gg/pes25cnWKy"><img alt="Discord" src="https://tr7zw.github.io/uikit/social_buttons_icon/Discord-Button-64.png"></a>
   </p>
   <p>
-    <a href="https://bstats.org/plugin/bukkit/mCraft/33357"><img alt="bStats" src="https://img.shields.io/badge/bStats-33357-2F9BE6?style=for-the-badge"></a>
     <a href="https://github.com/miklires/mCraft/releases"><img alt="Release" src="https://img.shields.io/github/v/release/miklires/mCraft?style=for-the-badge"></a>
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-5382A1?style=for-the-badge">
   </p>
@@ -90,9 +89,9 @@ Custom ingredients are matched by stable PDC ID, not display name or base materi
 
 Obtain `MCraftAPI` from Bukkit's Services Manager. It supports item lookup, tag lookup, ID lookup, overflow-safe giving, and upgrading older item versions without direct storage access.
 
-## Telemetry and updates
+## Privacy
 
-mCraft uses anonymous [bStats metrics](https://bstats.org/plugin/bukkit/mCraft/33357). Disable them with `metrics.enabled: false`. No item contents or player identifiers are collected. Disable public version checks separately with `updates.enabled: false`.
+The plugin does not send usage telemetry to external services. The optional update check reads public Modrinth release metadata. It does not send server statistics or install updates. To turn it off, set `updates.enabled: false`.
 
 ## Build
 

@@ -22,10 +22,6 @@ defaults:
   next-item-id: 1
   next-recipe-id: 1
 
-metrics:
-  enabled: true
-  bstats-id: 33357
-
 updates:
   enabled: true
   modrinth-project-id: "mCraft"
