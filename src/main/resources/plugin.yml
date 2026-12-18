@@ -1,10 +1,10 @@
 name: mCraft
 version: ${version}
 main: io.github.miklires.mcraft.MCraft
-api-version: '26.3'
+api-version: '26.4'
 author: miklires
 description: Custom crafting recipes plugin
-folia-supported: true
+folia-supported: false
 
 commands:
   mcraft:
